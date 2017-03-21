@@ -5,11 +5,11 @@ Definir e desenvolver um software para integração com os serviços oferecidos 
 
 Onde encontrar detalhes sobre o trabalho (links)?
 **Links úteis**
+
 [DATASUS - Interoperabilidade](http://datasus.saude.gov.br/interoperabilidade)
 
 [DATASUS - Catálogo de Serviço](http://datasus.saude.gov.br/interoperabilidade/catalogo-de-servicos)
-[Especificação Técnica para Integração PIX/PDQ]
 
-(http://datasus.saude.gov.br/images/Interoperabilidade/Especificacao%20Tecnica%20para%20Integracao%20PIX-PDQ%20com%20o%20Cartao%20Nacional%20de%20Saude%20v5%2020.pdf)
+[Especificação Técnica para Integração PIX/PDQ](http://datasus.saude.gov.br/images/Interoperabilidade/Especificacao%20Tecnica%20para%20Integracao%20PIX-PDQ%20com%20o%20Cartao%20Nacional%20de%20Saude%20v5%2020.pdf)
 
 Qual a solução preliminar (dois parágrafos, no máximo) oferecida pela equipe?
