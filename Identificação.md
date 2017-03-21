@@ -13,3 +13,4 @@ Definir e desenvolver um software para integração com os serviços oferecidos 
 [Algoritmo de validação do CNS](http://esusab.github.io/integracao/docs/algoritmo_CNS.html)
 
 Qual a solução preliminar (dois parágrafos, no máximo) oferecida pela equipe?
+## **Solução Preliminar**
