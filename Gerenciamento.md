@@ -87,6 +87,8 @@ Desenvolvedor          | Bruno Messias
 # 3 - Requisitos
 O propósito dos Requisitos é garantir o entendimento especifico do que deve ser feito baseado no escopo apresentado. Sendo que deve ser feito tanto os Requisitos Funcionais quanto os Não Funcionais.
 ## 3.1 - Requisitos Funcionais
+**[RF-01]** Realizar Consulta pela data de atualização 
+
 ## 3.2 - Requisitos Não Funcionais
 
 # 4 - Tarefas
